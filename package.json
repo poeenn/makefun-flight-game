@@ -1,0 +1,1 @@
+{"description":"Aurora Air Circuit: a browser flight game entered in make.fun's best flight game bounty.","name":"aurora-air-circuit","private":true,"scripts":{"serve":"node serve.ts","test":"node --test tests/game.test.js"},"type":"module","version":"1.0.0"}
